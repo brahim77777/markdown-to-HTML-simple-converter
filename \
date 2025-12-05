@@ -1,0 +1,19 @@
+const a = "# hello my friend";
+const b = "## hello my friend";
+const c = "### hello my friend";
+
+
+const heading = (string)=>{
+	const pattern = \#\
+	
+}
+
+
+
+
+
+
+
+
+
+
