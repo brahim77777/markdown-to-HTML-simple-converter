@@ -1,22 +1,27 @@
 const a = "# hello my friend";
+const aa = "#hello my friend";
 const b = "# # hello my friend";
 const c = "### hello my friend, ### a;lksjdf ";
-
+const d = "###### hello my friend";
 
 const heading = (string)=>{
-	let tag = "";
 	const pattern = /^\s+|^#+\s/g
-	pattern.exec(string)	
-	let endpattern = pattern.lastIndex-2
+	if(pattern.exec(string)	==  null)
+		return string
 
-	string = "<h"+endpattern+">"+string.substring(endpattern+1) + "</h"+endpattern+">";
+	let headingNumber = pattern.lastIndex-1
+	
+
+	string = "<h"+headingNumber+">"+string.substring(headingNumber) + "</h"+headingNumber+">";
 	return string
 	
 }
 
 console.log(heading(a))
+console.log(heading(aa))
 console.log(heading(b))
 console.log(heading(c))
+console.log(heading(d))
 
 
 
